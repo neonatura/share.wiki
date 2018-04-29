@@ -12,7 +12,7 @@ Copy the dependant DLLs for MSYS2 that will be required to the the service and u
   cp /usr/bin/msys-gcc_s-seh-1.dll ~/libshare
 
 
-** Share Runtime Library **
+<h3>Share Runtime Library</h3>
 
 Download and install the libshare library:
   git clone https://github.com/neonatura/share ./libshare
@@ -23,7 +23,7 @@ Download and install the libshare library:
   make install
 
 
-** Share Library Installation **
+<h3>Share Library Installation</h3>
 
 From the share build directory, copy the executables to the temporary release directory:
   cp ~/bin/*.exe ~/libshare
