@@ -1,36 +1,3 @@
-This is the official source code repository for the share runtime library and utility suite. 
-
-Version: 3.1
-
-Links:
-<a href="http://sharelib.net/download/libshare/">Download Share Library</a>
-/
-<a href="http://sharelib.net/libshare/">Share Library Documentation</a>
-
-<h2>Quick Instructions</h2>
-
-<h3>Share Library Build Instructions</h3>
-
-On linux, a build can be performed by running the following:
-<i><small><pre>
-  git clone https://github.com/neonatura/share
-  cd share
-  mkdir build
-  cd build
-  ../configure
-  make
-  make install
-</pre></small><i>
-
- Note: Use --libdir=/usr/lib64 on Cent OS platforms.
-
-<h3>Build Dependencies</h3>
-
-You must install the 'gcc-java' package in order to provide the "jni.h" gcc header file for the java API to compile correctly. To install on linux run 'yum install gcc-java' or 'apt-get install gcc-java'.
-
-SWIG is optional. Pre-built source code has been generated as part of the distritution. To install on linux run 'yum install swig' or 'apt-get install swig'.
-
-<h2>Library Specifications</h2> 
 
 <h4>Networking / IPC</h4>
 Provides simplified standard socket processing in addition to a proprietary ESL (encoded stream layer) protocol for encryption communications.
@@ -78,12 +45,3 @@ Geodetic manipulation routines including a pre-supplied database of over one-mil
 
 A simplified buffered logging with severity level filter is provided.
 
-<h4>Portability</h4>
-
-The share library supports API calls from both php and java.
-
-The libshare library introduces a new programming language called "SEXE" which is based on the LUA scripting language provided by puerto-rico university. The suite includes the "sxc" (SEXE binary compiler) and "sx" (SEXE executor) programs for respectively compiling and running SEXE programs. In addition, SEXE programs can be run directly from the "sxsh" shell.
-
-Link against the "share_sexe" library for access to the SEXE runtime calls.
-
-The share library can be compiled on the unix (posix) and windows based platforms.
